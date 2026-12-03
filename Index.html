@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sharief Family Wedding Celebrations · 24–26 Dec 2026</title>
+
+  <!-- Open Graph / WhatsApp Preview Meta Tags -->
+  <meta property="og:title" content="Sharief Family Wedding Celebrations · Nagpur" />
+  <meta property="og:description" content="With the blessings of Almighty Allah, we cordially invite you to the Nikah, Walima, Carnival & Reception celebrations (24–26 December 2026, Nagpur)." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Amiri (Arabic), Great Vibes (Calligraphy), Cormorant Garamond (Luxury Serif), Plus Jakarta Sans (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vanilla: '#f0eada',
+            'vanilla-soft': '#f8f4ea',
+            'vanilla-bright': '#fcfaf4',
+            blackberry: '#3f2a47',
+            'plum-deep': '#2b1b32',
+            'plum-muted': '#654b6f',
+            'plum-tint': '#e6ddd2',
+            champagne: '#b9965b',
+          },
+          fontFamily: {
+            arabic: ['"Amiri"', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --vanilla: #f0eada;
+      --vanilla-soft: #f8f4ea;
+      --vanilla-bright: #fcfaf4;
+      --blackberry: #3f2a47;
+      --plum-deep: #2b1b32;
+      --plum-muted: #654b6f;
+      --plum-tint: #e6ddd2;
+      --champagne: #b9965b;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #f0eada 0%, #f5f0e2 50%, #ebe3d3 100%);
+      color: var(--blackberry);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* =========================================
+       LUXURY CARDS & CORNER FRAMES
+       ========================================= */
+    .light-card {
+      position: relative;
+      background: rgba(252, 250, 244, 0.94);
+      border: 1px solid rgba(63, 42, 71, 0.22);
+      box-shadow: 0 14px 36px -16px rgba(43, 27, 50, 0.16);
+      backdrop-filter: blur(8px);
+    }
+
+    .dark-event-card {
+      position: relative;
+      background: linear-gradient(165deg, #3f2a47 0%, #322039 55%, #2b1b32 100%);
+      border: 1px solid rgba(185, 150, 91, 0.42);
+      color: #f0eada;
+      box-shadow: 0 22px 48px -18px rgba(43, 27, 50, 0.55);
+    }
+
+    /* Delicate Corner Brackets */
+    .corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+    }
+    .corner-tl { top: 10px; left: 10px; border-top: 1.5px solid currentColor; border-left: 1.5px solid currentColor; }
+    .corner-tr { top: 10px; right: 10px; border-top: 1.5px solid currentColor; border-right: 1.5px solid currentColor; }
+    .corner-bl { bottom: 10px; left: 10px; border-bottom: 1.5px solid currentColor; border-left: 1.5px solid currentColor; }
+    .corner-br { bottom: 10px; right: 10px; border-bottom: 1.5px solid currentColor; border-right: 1.5px solid currentColor; }
+
+    /* =========================================
+       STAGE 1: 3D WAX-SEAL ENVELOPE OVERLAY
+       ========================================= */
+    #envelope-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: radial-gradient(circle at 50% 35%, #fcfaf4 0%, #f0eada 58%, #e6ddd2 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s ease;
+    }
+    #envelope-overlay.hidden-overlay {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-stage {
+      perspective: 1200px;
+      width: 100%;
+      max-width: 344px;
+      position: relative;
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.42 / 1;
+      border-radius: 16px;
+      background: linear-gradient(160deg, #f8f4ea 0%, #ebe3d2 100%);
+      box-shadow:
+        0 26px 56px -18px rgba(43, 27, 50, 0.32),
+        0 6px 16px rgba(63, 42, 71, 0.1),
+        inset 0 0 0 1px rgba(63, 42, 71, 0.22);
+      cursor: pointer;
+    }
+
+    /* Inner Mini Preview Card that Slides Up */
+    .envelope-inner-card {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: 8%;
+      height: 86%;
+      background: #fcfaf4;
+      border: 1px solid rgba(63, 42, 71, 0.28);
+      border-radius: 12px;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(43, 27, 50, 0.18);
+      transform: translateY(0) scale(0.95);
+      opacity: 0;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+    }
+    .envelope-wrapper.is-open .envelope-inner-card {
+      transform: translateY(-60%) scale(1.03);
+      opacity: 1;
+      z-index: 5;
+    }
+
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 4;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+      pointer-events: none;
+    }
+    .envelope-wrapper.is-open .envelope-flap {
+      transform: rotateX(175deg);
+      z-index: 1;
+    }
+
+    /* Glossy Blackberry Cordial Wax Seal */
+    .wax-seal {
+      position: absolute;
+      top: 51%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      width: 80px;
+      height: 80px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 28%, #654b6f 0%, #3f2a47 56%, #2b1b32 100%);
+      box-shadow:
+        0 12px 26px rgba(43, 27, 50, 0.45),
+        0 0 0 4px rgba(248, 244, 234, 0.92),
+        inset 0 2px 6px rgba(240, 234, 218, 0.32),
+        inset 0 -4px 8px rgba(22, 12, 26, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+    .wax-seal::after {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border-radius: 9999px;
+      border: 1px dashed rgba(240, 234, 218, 0.65);
+    }
+    .envelope-wrapper.is-open .wax-seal {
+      transform: translate(-50%, -50%) scale(1.28);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 12px 26px rgba(43, 27, 50, 0.42), 0 0 0 4px rgba(248, 244, 234, 0.92), 0 0 0 9px rgba(63, 42, 71, 0.14); }
+      50% { box-shadow: 0 14px 30px rgba(43, 27, 50, 0.5), 0 0 0 4px rgba(252, 250, 244, 1), 0 0 0 15px rgba(63, 42, 71, 0.04); }
+    }
+    .wax-seal-pulse {
+      animation: sealPulse 2.6s ease-in-out infinite;
+    }
+
+    /* =========================================
+       AMBIENT FLOATING ACCENTS & SCROLL REVEAL
+       ========================================= */
+    .floating-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(5deg); }
+    }
+    @keyframes floatRev {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(14px) rotate(-5deg); }
+    }
+    .anim-float { animation: floatSlow 10s ease-in-out infinite; }
+    .anim-float-rev { animation: floatRev 12s ease-in-out infinite; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================
+       4-BAR ANIMATED MUSIC EQUALIZER
+       ========================================= */
+    .eq-bar {
+      width: 2.5px;
+      background: #f0eada;
+      border-radius: 2px;
+      height: 10px;
+      transition: height 0.2s ease;
+    }
+    .playing .eq-bar:nth-child(1) { animation: eq 0.82s ease-in-out infinite alternate; }
+    .playing .eq-bar:nth-child(2) { animation: eq 0.62s ease-in-out 0.15s infinite alternate; }
+    .playing .eq-bar:nth-child(3) { animation: eq 0.92s ease-in-out 0.3s infinite alternate; }
+    .playing .eq-bar:nth-child(4) { animation: eq 0.72s ease-in-out 0.1s infinite alternate; }
+    .paused .eq-bar { height: 3px !important; animation: none !important; }
+
+    @keyframes eq {
+      0% { height: 3px; }
+      100% { height: 13px; }
+    }
+
+    /* Map Pin Pulse */
+    @keyframes pinPulse {
+      0% { transform: scale(0.9); opacity: 0.7; }
+      75% { transform: scale(1.85); opacity: 0; }
+      100% { transform: scale(1.85); opacity: 0; }
+    }
+    .pin-ring {
+      animation: pinPulse 2.3s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    /* Print Rules for Keepsake Modal */
+    @media print {
+      body * { visibility: hidden; }
+      #keepsake-printable, #keepsake-printable * { visibility: visible; }
+      #keepsake-printable {
+        position: fixed;
+        inset: 0;
+        background: #fcfaf4 !important;
+        box-shadow: none !important;
+        max-height: none !important;
+        overflow: visible !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+
+<body class="locked antialiased selection:bg-blackberry selection:text-vanilla">
+
+  <!-- =========================================================
+       SUBTLE FLOATING DECORATIVE BACKGROUND
+       ========================================================= -->
+  <div class="floating-bg" aria-hidden="true">
+    <svg class="anim-float absolute top-24 -left-5 w-20 h-20 opacity-[0.09]" viewBox="0 0 80 80" fill="none">
+      <polygon points="40,4 76,40 40,76 4,40" stroke="#3f2a47" stroke-width="1.2" />
+      <polygon points="40,14 66,40 40,66 14,40" stroke="#b9965b" stroke-width="0.9" />
+    </svg>
+    <svg class="anim-float-rev absolute top-[36%] -right-6 w-24 h-24 opacity-[0.09]" viewBox="0 0 100 100" fill="none">
+      <circle cx="42" cy="50" r="24" stroke="#3f2a47" stroke-width="1.3" />
+      <circle cx="62" cy="50" r="24" stroke="#b9965b" stroke-width="1.1" />
+    </svg>
+    <svg class="anim-float absolute bottom-32 -left-4 w-20 h-20 opacity-[0.08]" viewBox="0 0 80 80" fill="none">
+      <path d="M16 74V36C16 20 32 10 40 6C48 10 64 20 64 36V74" stroke="#3f2a47" stroke-width="1.2" />
+    </svg>
+    <div class="absolute top-[16%] right-[14%] w-1.5 h-1.5 rounded-full bg-champagne/60"></div>
+    <div class="absolute top-[52%] left-[10%] w-1.5 h-1.5 rounded-full bg-blackberry/25"></div>
+    <div class="absolute top-[78%] right-[12%] w-1.5 h-1.5 rounded-full bg-champagne/60"></div>
+  </div>
+
+  <!-- =========================================================
+       STAGE 1: FULL-SCREEN 3D WAX-SEAL ENVELOPE
+       ========================================================= -->
+  <div id="envelope-overlay" role="dialog" aria-label="Sharief Family Wedding Invitation Envelope">
+    <div class="w-full max-w-[360px] flex flex-col items-center">
+      <!-- Top Bismillah -->
+      <p class="font-arabic text-2xl text-blackberry mb-5 tracking-wide">
+        بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ
+      </p>
+
+      <!-- 3D Envelope -->
+      <div class="envelope-stage">
+        <div id="envelope" class="envelope-wrapper" onclick="openEnvelope()" role="button" tabindex="0" aria-label="Tap wax seal to open wedding invitation">
+          <!-- Inner Sliding Preview Card -->
+          <div class="envelope-inner-card">
+            <span class="font-arabic text-lg text-blackberry mb-0.5">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ</span>
+            <span class="font-sans text-[9px] font-semibold tracking-[0.24em] uppercase text-plum-muted mt-1">Sharief Family</span>
+            <p class="font-script text-[26px] text-blackberry leading-tight mt-0.5">Wedding Celebrations</p>
+            <p class="text-[10px] font-medium tracking-[0.16em] uppercase text-plum-muted mt-1">
+              24 – 26 December 2026 • Nagpur
+            </p>
+          </div>
+
+          <!-- Envelope Body & Hairline Bevels -->
+          <div class="envelope-pocket">
+            <svg viewBox="0 0 344 242" preserveAspectRatio="none" class="w-full h-full">
+              <polygon points="0,0 172,126 0,242" fill="#f7f3e8" stroke="#cbbba6" stroke-width="1" />
+              <polygon points="344,0 172,126 344,242" fill="#f4eee0" stroke="#cbbba6" stroke-width="1" />
+              <polygon points="0,242 172,118 344,242" fill="#ede5d4" stroke="#b9965b" stroke-opacity="0.55" stroke-width="1.2" />
+            </svg>
+            <div class="absolute bottom-3.5 inset-x-0 text-center">
+              <p class="font-serif italic text-[13px] tracking-wide text-blackberry/85">
+                <span class="text-champagne mr-1">✦</span> Sharief Family Celebrations <span class="text-champagne ml-1">✦</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Top 3D Rotating Flap -->
+          <div class="envelope-flap">
+            <svg viewBox="0 0 344 140" preserveAspectRatio="none" class="w-full h-full drop-shadow-sm">
+              <polygon points="0,0 344,0 172,136" fill="#fcfaf4" stroke="#b9965b" stroke-opacity="0.5" stroke-width="1.2" />
+            </svg>
+          </div>
+
+          <!-- Glossy Blackberry Cordial Wax Seal -->
+          <div class="wax-seal wax-seal-pulse">
+            <span class="font-script text-4xl text-vanilla drop-shadow-sm select-none pr-1 pt-0.5">S</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tap Pill Button -->
+      <button
+        onclick="openEnvelope()"
+        class="mt-8 px-7 py-3 rounded-full bg-vanilla-bright border border-blackberry/70 text-blackberry text-xs font-semibold tracking-[0.2em] uppercase shadow-sm hover:bg-blackberry hover:text-vanilla active:scale-95 transition-all duration-300 flex items-center gap-2.5"
+      >
+        <span class="text-champagne">✦</span>
+        <span>TAP SEAL TO OPEN</span>
+        <span class="text-champagne">✦</span>
+      </button>
+
+      <p class="mt-4 text-[11px] font-semibold tracking-[0.22em] uppercase text-plum-muted">
+        24 – 26 DECEMBER 2026 • NAGPUR
+      </p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING TOP-RIGHT CONTROLS (FULLSCREEN + MUSIC)
+       ========================================================= -->
+  <div id="top-controls" class="fixed top-4 right-4 z-40 flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-700">
+    <button
+      id="fullscreen-btn"
+      onclick="toggleFullscreen()"
+      aria-label="Toggle Fullscreen"
+      class="w-10 h-10 rounded-full bg-blackberry/95 text-vanilla backdrop-blur-md shadow-lg flex items-center justify-center border border-champagne/40 active:scale-95 transition"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+      </svg>
+    </button>
+
+    <button
+      id="music-btn"
+      onclick="toggleMusic()"
+      aria-label="Toggle Background Music"
+      class="playing h-10 px-4 rounded-full bg-blackberry/95 text-vanilla backdrop-blur-md shadow-lg flex items-center gap-2.5 border border-champagne/40 active:scale-95 transition"
+    >
+      <div class="flex items-end gap-[2.5px] h-3.5">
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+      </div>
+      <span id="music-label" class="text-[11px] font-semibold tracking-[0.15em] uppercase">MUTE</span>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION
+       ========================================================= -->
+  <div id="toast" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-plum-deep/95 text-vanilla text-xs font-medium tracking-wide border border-champagne/40 shadow-xl opacity-0 pointer-events-none transition-all duration-300 whitespace-nowrap">
+    Notification
+  </div>
+
+  <!-- =========================================================
+       STAGE 2: MAIN SCROLLABLE INVITATION (MAX-WIDTH 460PX)
+       ========================================================= -->
+  <main id="main-content" class="relative z-10 max-w-[460px] mx-auto px-4 pt-16 pb-32">
+
+    <!-- *******************************************************
+         SECTION 1 — INVITATION (PDF PAGE 1)
+         ******************************************************* -->
+    <section id="invitation" data-nav="invitation" class="pt-4 pb-10 flex flex-col items-center text-center">
+      <!-- Geometric Arch Ornament in Blackberry Cordial -->
+      <div class="reveal mb-5">
+        <svg class="w-24 h-16 mx-auto" viewBox="0 0 120 80" fill="none">
+          <path d="M20 78V38C20 22 44 10 60 4C76 10 100 22 100 38V78" stroke="#3f2a47" stroke-width="1.2" />
+          <path d="M28 78V40C28 27 47 16 60 11C73 16 92 27 92 40V78" stroke="#b9965b" stroke-width="0.9" />
+          <circle cx="60" cy="40" r="2.4" fill="#3f2a47" />
+        </svg>
+      </div>
+
+      <!-- Crisp Arabic Bismillah & Subtitle -->
+      <div class="reveal">
+        <h1 class="font-arabic text-3xl sm:text-4xl text-blackberry leading-relaxed">
+          بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ
+        </h1>
+        <p class="font-serif italic text-[15.5px] text-plum-muted mt-1.5">
+          In the name of Allah, The Most Beneficent &amp; Merciful
+        </p>
+      </div>
+
+      <!-- Divider -->
+      <div class="reveal flex items-center justify-center gap-3 my-5 w-48">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-blackberry/40"></span>
+        <span class="text-champagne text-xs">✦</span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-blackberry/40"></span>
+      </div>
+
+      <!-- Dua Block -->
+      <div class="reveal px-2">
+        <p class="font-serif text-[17px] text-blackberry leading-relaxed">
+          May Allah Bless This Marriage With Love, Understanding, Happiness, Prosperity &amp; Success... <span class="italic font-semibold text-plum-muted">(Aameen)</span>
+        </p>
+      </div>
+
+      <!-- Ornamental Monogram S Divider -->
+      <div class="reveal my-7 flex items-center justify-center gap-4 w-full">
+        <span class="h-[1px] w-16 bg-blackberry/25"></span>
+        <div class="w-16 h-16 rounded-full bg-blackberry text-vanilla shadow-md flex items-center justify-center relative border-2 border-vanilla-bright ring-1 ring-blackberry/30">
+          <div class="absolute inset-1.5 rounded-full border border-dashed border-vanilla/50"></div>
+          <span class="font-script text-4xl pr-1 pt-0.5">S</span>
+        </div>
+        <span class="h-[1px] w-16 bg-blackberry/25"></span>
+      </div>
+
+      <!-- Bordered Vanilla Ice / Cream Host Card -->
+      <div class="reveal light-card rounded-3xl w-full p-7 text-blackberry">
+        <span class="corner corner-tl text-blackberry/60"></span>
+        <span class="corner corner-tr text-blackberry/60"></span>
+        <span class="corner corner-bl text-blackberry/60"></span>
+        <span class="corner corner-br text-blackberry/60"></span>
+
+        <p class="text-[10px] font-bold tracking-[0.26em] uppercase text-blackberry mb-4">
+          CORDIAL INVITATION
+        </p>
+
+        <p class="font-serif italic text-[14.5px] text-plum-muted mb-1">
+          With the heavenly blessing of
+        </p>
+        <h2 class="font-serif text-xl sm:text-[22px] font-semibold text-blackberry leading-snug">
+          Late Mrs. &amp; Mr. Haji Abdul Sattar Sharief
+        </h2>
+
+        <div class="flex items-center justify-center gap-2.5 my-4">
+          <span class="h-[1px] w-10 bg-blackberry/25"></span>
+          <span class="text-champagne text-[10px]">✦</span>
+          <span class="h-[1px] w-10 bg-blackberry/25"></span>
+        </div>
+
+        <h2 class="font-serif text-2xl font-semibold text-blackberry leading-snug">
+          Haji Ali Mohammed Sharief
+        </h2>
+
+        <div class="flex items-center justify-center gap-2.5 my-3">
+          <span class="h-[1px] w-8 bg-blackberry/20"></span>
+          <span class="font-script text-2xl text-champagne">&amp;</span>
+          <span class="h-[1px] w-8 bg-blackberry/20"></span>
+        </div>
+
+        <h2 class="font-serif text-2xl font-semibold text-blackberry leading-snug">
+          Mrs. Hajiyani Mariyam Ali Mohammed Sharief
+        </h2>
+
+        <p class="font-serif text-[16px] text-plum-muted leading-relaxed mt-4 px-1">
+          Request the honour of your presence &amp; blessing of the wedding reception of grand son &amp; grand daughter.
+        </p>
+      </div>
+    </section>
+
+    <!-- *******************************************************
+         SECTION 2 — EVENTS (PDF PAGES 2 TO 6 IN EXACT ORDER)
+         Signature Blackberry Cordial Dark Luxury Contrast Cards
+         ******************************************************* -->
+    <section id="events" data-nav="events" class="pt-6 pb-10">
+      <div class="reveal text-center mb-7">
+        <p class="text-[10px] font-bold tracking-[0.26em] uppercase text-plum-muted mb-1.5">
+          ✦ The Celebrations ✦
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-blackberry">
+          You Are Invited
+        </h2>
+        <p class="font-serif italic text-[15px] text-plum-muted mt-1 px-4">
+          Five auspicious gatherings of love, dua, and togetherness.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+
+        <!-- =========================================
+             EVENT 1 — PDF PAGE 2 (NIKAH CEREMONY)
+             ========================================= -->
+        <article class="reveal dark-event-card rounded-3xl p-6 sm:p-7 text-center">
+          <span class="corner corner-tl text-champagne/70"></span>
+          <span class="corner corner-tr text-champagne/70"></span>
+          <span class="corner corner-bl text-champagne/70"></span>
+          <span class="corner corner-br text-champagne/70"></span>
+
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-vanilla/10 border border-champagne/40 text-[10px] font-semibold tracking-[0.18em] uppercase text-vanilla mb-4">
+            <span class="text-champagne">✦</span>
+            <span>Event 01 · 24 December 2026</span>
+          </div>
+
+          <p class="font-serif italic text-[14px] text-vanilla/80 leading-relaxed">
+            With the blessings of Almighty Allah
+          </p>
+          <p class="font-serif text-[14.5px] text-vanilla/90 leading-relaxed mb-2">
+            We are pleased to invite you to the Nikah Ceremony of
+          </p>
+
+          <h3 class="font-serif text-3xl font-semibold text-vanilla tracking-wide mb-4">
+            Nikah Ceremony
+          </h3>
+
+          <!-- Couple Box -->
+          <div class="py-4 px-3 rounded-2xl bg-plum-deep/55 border border-vanilla/15 mb-4">
+            <p class="font-script text-4xl text-vanilla leading-tight">Akram</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (S/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)
+            </p>
+
+            <div class="flex items-center justify-center gap-3 my-2">
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+              <span class="font-script text-2xl text-champagne">weds</span>
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+            </div>
+
+            <p class="font-script text-4xl text-vanilla leading-tight">Lubaba</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (D/o. Mrs. &amp; Mr. Junaid Gazi)
+            </p>
+          </div>
+
+          <p class="text-[11px] font-semibold tracking-[0.24em] uppercase text-champagne mb-3.5">
+            :: INSHA ALLAH ::
+          </p>
+
+          <!-- Details Panel -->
+          <div class="space-y-2.5 text-left bg-vanilla/[0.06] border border-vanilla/15 rounded-2xl p-4 mb-5">
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Nikah On Thursday, 24th December 2026</p>
+                <p class="text-xs text-vanilla/75 mt-0.5">At: 7.30 p.m.</p>
+              </div>
+            </div>
+            <div class="h-[1px] bg-vanilla/15"></div>
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">The Grand Jashan Lawn</p>
+                <p class="text-xs text-vanilla/75">Khairi Kamptee Road, Nagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="space-y-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=The+Grand+Jashan+Lawn+Khairi+Kamptee+Road+Nagpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 rounded-xl bg-vanilla text-blackberry text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-md hover:bg-vanilla-bright active:scale-[0.98] transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Get Directions
+            </a>
+            <div class="flex gap-2">
+              <button
+                onclick="downloadICS('Nikah Ceremony - Akram & Lubaba', '20261224T193000', '20261224T223000', 'The Grand Jashan Lawn, Khairi Kamptee Road, Nagpur', 'Nikah Ceremony of Akram & Lubaba - Sharief Family')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                Add to Calendar
+              </button>
+              <button
+                onclick="copyText('The Grand Jashan Lawn, Khairi Kamptee Road, Nagpur')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+              <button
+                onclick="openQrModal('The Grand Jashan Lawn', 'Khairi Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=The+Grand+Jashan+Lawn+Khairi+Kamptee+Road+Nagpur')"
+                aria-label="Show Venue QR Code"
+                class="w-10 shrink-0 rounded-xl bg-transparent border border-vanilla/30 text-champagne flex items-center justify-center hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 3h2m4 0h-2m0-3v6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             EVENT 2 — PDF PAGE 3 (NIKAH CEREMONY)
+             ========================================= -->
+        <article class="reveal dark-event-card rounded-3xl p-6 sm:p-7 text-center">
+          <span class="corner corner-tl text-champagne/70"></span>
+          <span class="corner corner-tr text-champagne/70"></span>
+          <span class="corner corner-bl text-champagne/70"></span>
+          <span class="corner corner-br text-champagne/70"></span>
+
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-vanilla/10 border border-champagne/40 text-[10px] font-semibold tracking-[0.18em] uppercase text-vanilla mb-4">
+            <span class="text-champagne">✦</span>
+            <span>Event 02 · 25 December 2026</span>
+          </div>
+
+          <h3 class="font-serif text-3xl font-semibold text-vanilla tracking-wide mb-4">
+            Nikah Ceremony
+          </h3>
+
+          <div class="py-4 px-3 rounded-2xl bg-plum-deep/55 border border-vanilla/15 mb-4">
+            <p class="font-script text-4xl text-vanilla leading-tight">Mohammed Baghdad</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (S/o. Mrs. &amp; Mr. Asif Ali Mohammed Sharief)
+            </p>
+
+            <div class="flex items-center justify-center gap-3 my-2">
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+              <span class="font-script text-2xl text-champagne">weds</span>
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+            </div>
+
+            <p class="font-script text-4xl text-vanilla leading-tight">Zarina</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (D/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)
+            </p>
+          </div>
+
+          <p class="text-[11px] font-semibold tracking-[0.24em] uppercase text-champagne mb-3.5">
+            INSHA ALLAH
+          </p>
+
+          <div class="space-y-2.5 text-left bg-vanilla/[0.06] border border-vanilla/15 rounded-2xl p-4 mb-4">
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Nikah On Friday, 25th December 2026</p>
+                <p class="text-xs text-vanilla/75 mt-0.5">At 8.00 p.m. — Followed by Dinner</p>
+              </div>
+            </div>
+            <div class="h-[1px] bg-vanilla/15"></div>
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Green Velvet Lawn</p>
+                <p class="text-xs text-vanilla/75">Eden Greenz, Kamptee Road, Nagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Welcoming Members -->
+          <div class="bg-plum-deep/50 border border-champagne/25 rounded-2xl px-4 py-3 mb-5">
+            <p class="text-[10px] font-semibold tracking-[0.2em] uppercase text-champagne mb-1.5">
+              :: Awaiting To Welcome You ::
+            </p>
+            <p class="font-serif text-[15px] text-vanilla/90 leading-relaxed">
+              Haji Iqbal Gigra · Haji Gulam Yasin Sharief<br />
+              Aftab Ali Mohammed Sharief · Nearest &amp; Dearest
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 rounded-xl bg-vanilla text-blackberry text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-md hover:bg-vanilla-bright active:scale-[0.98] transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Get Directions
+            </a>
+            <div class="flex gap-2">
+              <button
+                onclick="downloadICS('Nikah Ceremony - Mohammed Baghdad & Zarina', '20261225T200000', '20261225T230000', 'Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur', 'Nikah Ceremony of Mohammed Baghdad & Zarina - Followed by Dinner')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                Add to Calendar
+              </button>
+              <button
+                onclick="copyText('Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+              <button
+                onclick="openQrModal('Green Velvet Lawn, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')"
+                aria-label="Show Venue QR Code"
+                class="w-10 shrink-0 rounded-xl bg-transparent border border-vanilla/30 text-champagne flex items-center justify-center hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 3h2m4 0h-2m0-3v6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             EVENT 3 — PDF PAGE 4 (WALIMA CEREMONY)
+             ========================================= -->
+        <article class="reveal dark-event-card rounded-3xl p-6 sm:p-7 text-center">
+          <span class="corner corner-tl text-champagne/70"></span>
+          <span class="corner corner-tr text-champagne/70"></span>
+          <span class="corner corner-bl text-champagne/70"></span>
+          <span class="corner corner-br text-champagne/70"></span>
+
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-vanilla/10 border border-champagne/40 text-[10px] font-semibold tracking-[0.18em] uppercase text-vanilla mb-4">
+            <span class="text-champagne">✦</span>
+            <span>Event 03 · 25 December 2026</span>
+          </div>
+
+          <h3 class="font-serif text-3xl font-semibold text-vanilla tracking-wide mb-2">
+            Walima Ceremony
+          </h3>
+
+          <p class="font-serif text-[16px] font-semibold text-vanilla">
+            Mrs. Hajiyani Mariyam Ali Mohammed Sharief
+          </p>
+          <p class="font-serif italic text-[14px] text-vanilla/80 leading-relaxed mb-4">
+            Request the honour of your presence &amp; blessing of the wedding reception of grand son
+          </p>
+
+          <div class="py-4 px-3 rounded-2xl bg-plum-deep/55 border border-vanilla/15 mb-4">
+            <p class="font-script text-4xl text-vanilla leading-tight">Mohammed Ikram</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (S/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)
+            </p>
+
+            <div class="flex items-center justify-center gap-3 my-2">
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+              <span class="font-script text-2xl text-champagne">weds</span>
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+            </div>
+
+            <p class="font-script text-4xl text-vanilla leading-tight">Lubaba</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (D/o. Mrs. &amp; Mr. Junaid Gazi, Nagpur)
+            </p>
+          </div>
+
+          <p class="text-[11px] font-semibold tracking-[0.24em] uppercase text-champagne mb-3.5">
+            INSHA ALLAH
+          </p>
+
+          <div class="space-y-2.5 text-left bg-vanilla/[0.06] border border-vanilla/15 rounded-2xl p-4 mb-4">
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Friday, 25th December 2026</p>
+                <p class="text-xs text-vanilla/75 mt-0.5">After Namaz-e-Jumma — 2.00 p.m. Onwards</p>
+              </div>
+            </div>
+            <div class="h-[1px] bg-vanilla/15"></div>
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">The Ballroom</p>
+                <p class="text-xs text-vanilla/75">Eden Greenz, Kamptee Road, Nagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-plum-deep/50 border border-champagne/25 rounded-2xl px-4 py-3 mb-5">
+            <p class="text-[10px] font-semibold tracking-[0.2em] uppercase text-champagne mb-1.5">
+              :: Awaiting To Welcome You ::
+            </p>
+            <p class="font-serif text-[15px] text-vanilla/90 leading-relaxed">
+              Haji Gulam Yasin Sharief · Aftab Ali Mohammed Sharief<br />
+              Nearest &amp; Dearest
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 rounded-xl bg-vanilla text-blackberry text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-md hover:bg-vanilla-bright active:scale-[0.98] transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Get Directions
+            </a>
+            <div class="flex gap-2">
+              <button
+                onclick="downloadICS('Walima Ceremony - Mohammed Ikram & Lubaba', '20261225T140000', '20261225T170000', 'The Ballroom, Eden Greenz, Kamptee Road, Nagpur', 'Walima Ceremony of Mohammed Ikram & Lubaba - After Namaz-e-Jumma')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                Add to Calendar
+              </button>
+              <button
+                onclick="copyText('The Ballroom, Eden Greenz, Kamptee Road, Nagpur')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+              <button
+                onclick="openQrModal('The Ballroom, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')"
+                aria-label="Show Venue QR Code"
+                class="w-10 shrink-0 rounded-xl bg-transparent border border-vanilla/30 text-champagne flex items-center justify-center hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 3h2m4 0h-2m0-3v6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             EVENT 4 — PDF PAGE 5 (CARNIVAL)
+             ========================================= -->
+        <article class="reveal dark-event-card rounded-3xl p-6 sm:p-7 text-center">
+          <span class="corner corner-tl text-champagne/70"></span>
+          <span class="corner corner-tr text-champagne/70"></span>
+          <span class="corner corner-bl text-champagne/70"></span>
+          <span class="corner corner-br text-champagne/70"></span>
+
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-vanilla/10 border border-champagne/40 text-[10px] font-semibold tracking-[0.18em] uppercase text-vanilla mb-4">
+            <span class="text-champagne">✦</span>
+            <span>Event 04 · 26 December 2026</span>
+          </div>
+
+          <h3 class="font-serif text-3xl font-semibold text-vanilla tracking-wide">
+            Carnival
+          </h3>
+          <p class="text-[11px] font-bold tracking-[0.22em] uppercase text-champagne mt-1 mb-3">
+            LET THE CELEBRATIONS BEGIN!
+          </p>
+
+          <p class="font-serif italic text-[15px] text-vanilla/85 mb-3">
+            Join us for a magical carnival celebrating the wedding of
+          </p>
+
+          <div class="py-3.5 px-3 rounded-2xl bg-plum-deep/55 border border-vanilla/15 mb-4">
+            <p class="font-script text-4xl text-vanilla leading-tight">Baghdad &amp; Zarina</p>
+          </div>
+
+          <div class="space-y-2.5 text-left bg-vanilla/[0.06] border border-vanilla/15 rounded-2xl p-4 mb-4">
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Saturday, 26th December 2026</p>
+                <p class="text-xs text-vanilla/75 mt-0.5">at 11.30 a.m. — Followed by Lunch</p>
+              </div>
+            </div>
+            <div class="h-[1px] bg-vanilla/15"></div>
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Central Lawn</p>
+                <p class="text-xs text-vanilla/75">Eden Greenz, Kamptee Road, Nagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="font-serif italic text-[14.5px] text-vanilla/80 leading-relaxed mb-5 px-1">
+            An afternoon filled with joy, laughter and unforgettable memories awaits! Your presence will make our celebration even more special.
+          </p>
+
+          <div class="space-y-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 rounded-xl bg-vanilla text-blackberry text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-md hover:bg-vanilla-bright active:scale-[0.98] transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Get Directions
+            </a>
+            <div class="flex gap-2">
+              <button
+                onclick="downloadICS('Wedding Carnival - Baghdad & Zarina', '20261226T113000', '20261226T150000', 'Central Lawn, Eden Greenz, Kamptee Road, Nagpur', 'Magical Carnival celebrating the wedding of Baghdad & Zarina - Followed by Lunch')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                Add to Calendar
+              </button>
+              <button
+                onclick="copyText('Central Lawn, Eden Greenz, Kamptee Road, Nagpur')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+              <button
+                onclick="openQrModal('Central Lawn, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')"
+                aria-label="Show Venue QR Code"
+                class="w-10 shrink-0 rounded-xl bg-transparent border border-vanilla/30 text-champagne flex items-center justify-center hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 3h2m4 0h-2m0-3v6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             EVENT 5 — PDF PAGE 6 (RECEPTION)
+             ========================================= -->
+        <article class="reveal dark-event-card rounded-3xl p-6 sm:p-7 text-center">
+          <span class="corner corner-tl text-champagne/70"></span>
+          <span class="corner corner-tr text-champagne/70"></span>
+          <span class="corner corner-bl text-champagne/70"></span>
+          <span class="corner corner-br text-champagne/70"></span>
+
+          <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-vanilla/10 border border-champagne/40 text-[10px] font-semibold tracking-[0.18em] uppercase text-vanilla mb-4">
+            <span class="text-champagne">✦</span>
+            <span>Event 05 · 26 December 2026</span>
+          </div>
+
+          <h3 class="font-serif text-3xl font-semibold text-vanilla tracking-wide mb-4">
+            Reception
+          </h3>
+
+          <div class="py-4 px-3 rounded-2xl bg-plum-deep/55 border border-vanilla/15 mb-4">
+            <p class="font-script text-4xl text-vanilla leading-tight">Mohammed Baghdad</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (S/o. Mrs. &amp; Mr. Asif Ali Mohammed Sharief)
+            </p>
+
+            <div class="flex items-center justify-center gap-3 my-2">
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+              <span class="font-script text-2xl text-champagne">weds</span>
+              <span class="h-[1px] w-10 bg-champagne/45"></span>
+            </div>
+
+            <p class="font-script text-4xl text-vanilla leading-tight">Zarina</p>
+            <p class="font-serif italic text-[14px] text-vanilla/75 mt-0.5">
+              (D/o. Mrs. &amp; Mr. Altaf Ali Mohammed Sharief)
+            </p>
+          </div>
+
+          <p class="text-[11px] font-semibold tracking-[0.24em] uppercase text-champagne mb-3.5">
+            INSHA ALLAH
+          </p>
+
+          <div class="space-y-2.5 text-left bg-vanilla/[0.06] border border-vanilla/15 rounded-2xl p-4 mb-4">
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Saturday, 26th December 2026</p>
+                <p class="text-xs text-vanilla/75 mt-0.5">8.00 p.m. Onwards</p>
+              </div>
+            </div>
+            <div class="h-[1px] bg-vanilla/15"></div>
+            <div class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-champagne mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div>
+                <p class="text-sm font-semibold text-vanilla">Green Velvet Lawn</p>
+                <p class="text-xs text-vanilla/75">Eden Greenz, Kamptee Road, Nagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-plum-deep/50 border border-champagne/25 rounded-2xl px-4 py-3 mb-5">
+            <p class="text-[10px] font-semibold tracking-[0.2em] uppercase text-champagne mb-1.5">
+              :: Awaiting To Welcome You ::
+            </p>
+            <p class="font-serif text-[15px] text-vanilla/90 leading-relaxed">
+              Mohammed Ershad Iqbal Gigra · Haji Gulam Yasin Sharief<br />
+              Aftab Ali Mohammed Sharief · Nearest &amp; Dearest
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 rounded-xl bg-vanilla text-blackberry text-xs font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-md hover:bg-vanilla-bright active:scale-[0.98] transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+              Get Directions
+            </a>
+            <div class="flex gap-2">
+              <button
+                onclick="downloadICS('Wedding Reception - Mohammed Baghdad & Zarina', '20261226T200000', '20261226T233000', 'Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur', 'Wedding Reception of Mohammed Baghdad & Zarina - Sharief Family')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                Add to Calendar
+              </button>
+              <button
+                onclick="copyText('Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur')"
+                class="flex-1 py-2.5 px-2.5 rounded-xl bg-transparent border border-vanilla/30 text-vanilla text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+              <button
+                onclick="openQrModal('Green Velvet Lawn, Eden Greenz', 'Kamptee Road, Nagpur', 'https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur')"
+                aria-label="Show Venue QR Code"
+                class="w-10 shrink-0 rounded-xl bg-transparent border border-vanilla/30 text-champagne flex items-center justify-center hover:bg-vanilla/10 active:scale-95 transition"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 3h2m4 0h-2m0-3v6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- *******************************************************
+         SECTION 3 — VENUES (STYLIZED MAPS & SCANNABLE QR CODES)
+         ******************************************************* -->
+    <section id="venues" data-nav="venues" class="pt-6 pb-10">
+      <div class="reveal text-center mb-7">
+        <p class="text-[10px] font-bold tracking-[0.26em] uppercase text-plum-muted mb-1.5">
+          ✦ NAVIGATION &amp; DIRECTIONS ✦
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-blackberry">
+          The Venues
+        </h2>
+        <p class="font-serif italic text-[15px] text-plum-muted mt-1 px-4">
+          One-tap directions so you arrive with ease.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <!-- VENUE 1: THE GRAND JASHAN LAWN -->
+        <div class="reveal light-card rounded-3xl overflow-hidden">
+          <div class="relative h-44 bg-[#ece5d7] overflow-hidden border-b border-blackberry/15">
+            <svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+              <defs>
+                <pattern id="mapgrid1" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ded5c6" stroke-width="0.8" />
+                </pattern>
+              </defs>
+              <rect width="400" height="180" fill="url(#mapgrid1)" />
+              <rect x="36" y="24" width="56" height="32" rx="4" fill="#e2d9cb" />
+              <rect x="288" y="28" width="68" height="36" rx="4" fill="#e2d9cb" />
+              <rect x="118" y="118" width="64" height="30" rx="4" fill="#e2d9cb" />
+              <path d="M-10,122 Q125,68 210,88 T410,56" fill="none" stroke="#3f2a47" stroke-opacity="0.28" stroke-width="7" stroke-linecap="round" />
+              <path d="M88,-10 L262,190" fill="none" stroke="#b9965b" stroke-opacity="0.55" stroke-width="4" />
+              <path d="M242,-10 L215,190" fill="none" stroke="#654b6f" stroke-opacity="0.2" stroke-width="2.5" />
+            </svg>
+
+            <span class="absolute left-3.5 bottom-9 text-[9px] font-bold tracking-[0.2em] uppercase text-blackberry/70">
+              KHAIRI KAMPTEE ROAD
+            </span>
+            <span class="absolute right-3 bottom-3 px-2.5 py-1 rounded-full bg-vanilla-bright/95 border border-blackberry/20 text-[10px] font-semibold text-blackberry shadow-sm">
+              Nagpur, Maharashtra
+            </span>
+
+            <div class="absolute top-[42%] left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+              <div class="relative flex items-center justify-center">
+                <span class="pin-ring absolute w-11 h-11 rounded-full bg-blackberry/30"></span>
+                <div class="w-11 h-11 rounded-full bg-blackberry text-vanilla border-2 border-vanilla-bright shadow-md flex items-center justify-center relative z-10">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+              </div>
+              <span class="mt-1.5 px-3 py-0.5 rounded-full bg-vanilla-bright/95 border border-blackberry/25 text-[11px] font-semibold text-blackberry shadow-sm whitespace-nowrap">
+                The Grand Jashan Lawn
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <p class="text-[10px] font-bold tracking-[0.16em] uppercase text-plum-muted mb-1">
+                  Akram &amp; Lubaba Nikah · 24 Dec
+                </p>
+                <h3 class="font-serif text-2xl font-semibold text-blackberry leading-tight">
+                  The Grand Jashan Lawn
+                </h3>
+                <p class="text-xs text-plum-muted mt-1 leading-relaxed">
+                  Khairi Kamptee Road, Nagpur
+                </p>
+              </div>
+              <div class="shrink-0 p-1.5 bg-[#faf7ef] rounded-xl border border-blackberry/20 shadow-sm">
+                <img
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=3f2a47&bgcolor=faf7ef&data=https://www.google.com/maps/search/?api=1%26query=The+Grand+Jashan+Lawn+Khairi+Kamptee+Road+Nagpur"
+                  alt="QR Code for The Grand Jashan Lawn"
+                  class="w-16 h-16 rounded-md block"
+                  loading="lazy"
+                  onerror="this.src='https://placehold.co/160x160/faf7ef/3f2a47?text=MAP+QR'"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=The+Grand+Jashan+Lawn+Khairi+Kamptee+Road+Nagpur"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="py-2.5 px-3 rounded-full bg-blackberry text-vanilla text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:bg-plum-deep active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                </svg>
+                Open in Maps
+              </a>
+              <button
+                onclick="copyText('The Grand Jashan Lawn, Khairi Kamptee Road, Nagpur')"
+                class="py-2.5 px-3 rounded-full bg-vanilla-bright border border-blackberry/40 text-blackberry text-xs font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VENUE 2: EDEN GREENZ -->
+        <div class="reveal light-card rounded-3xl overflow-hidden">
+          <div class="relative h-44 bg-[#ece5d7] overflow-hidden border-b border-blackberry/15">
+            <svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid slice" class="w-full h-full">
+              <defs>
+                <pattern id="mapgrid2" width="28" height="28" patternUnits="userSpaceOnUse">
+                  <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ded5c6" stroke-width="0.8" />
+                </pattern>
+              </defs>
+              <rect width="400" height="180" fill="url(#mapgrid2)" />
+              <rect x="28" y="34" width="60" height="34" rx="4" fill="#e2d9cb" />
+              <rect x="280" y="96" width="70" height="38" rx="4" fill="#e2d9cb" />
+              <rect x="148" y="20" width="58" height="28" rx="4" fill="#e2d9cb" />
+              <path d="M-10,66 Q140,116 235,80 T410,96" fill="none" stroke="#3f2a47" stroke-opacity="0.28" stroke-width="7" stroke-linecap="round" />
+              <path d="M120,-10 L290,190" fill="none" stroke="#b9965b" stroke-opacity="0.55" stroke-width="4" />
+              <path d="M60,180 L195,-10" fill="none" stroke="#654b6f" stroke-opacity="0.2" stroke-width="2.5" />
+            </svg>
+
+            <span class="absolute left-3.5 bottom-9 text-[9px] font-bold tracking-[0.2em] uppercase text-blackberry/70">
+              KAMPTEE ROAD
+            </span>
+            <span class="absolute right-3 bottom-3 px-2.5 py-1 rounded-full bg-vanilla-bright/95 border border-blackberry/20 text-[10px] font-semibold text-blackberry shadow-sm">
+              Nagpur, Maharashtra
+            </span>
+
+            <div class="absolute top-[42%] left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+              <div class="relative flex items-center justify-center">
+                <span class="pin-ring absolute w-11 h-11 rounded-full bg-blackberry/30"></span>
+                <div class="w-11 h-11 rounded-full bg-blackberry text-vanilla border-2 border-vanilla-bright shadow-md flex items-center justify-center relative z-10">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+              </div>
+              <span class="mt-1.5 px-3 py-0.5 rounded-full bg-vanilla-bright/95 border border-blackberry/25 text-[11px] font-semibold text-blackberry shadow-sm whitespace-nowrap">
+                Eden Greenz
+              </span>
+            </div>
+          </div>
+
+          <div class="p-5">
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div>
+                <p class="text-[10px] font-bold tracking-[0.15em] uppercase text-plum-muted mb-1">
+                  Nikah, Walima, Carnival &amp; Reception · 25 &amp; 26 Dec
+                </p>
+                <h3 class="font-serif text-2xl font-semibold text-blackberry leading-tight">
+                  Eden Greenz
+                </h3>
+                <p class="text-[11px] font-semibold text-champagne mt-0.5">
+                  Green Velvet Lawn • The Ballroom • Central Lawn
+                </p>
+                <p class="text-xs text-plum-muted mt-1 leading-relaxed">
+                  Kamptee Road, Nagpur
+                </p>
+              </div>
+              <div class="shrink-0 p-1.5 bg-[#faf7ef] rounded-xl border border-blackberry/20 shadow-sm">
+                <img
+                  src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&color=3f2a47&bgcolor=faf7ef&data=https://www.google.com/maps/search/?api=1%26query=Eden+Greenz+Kamptee+Road+Nagpur"
+                  alt="QR Code for Eden Greenz"
+                  class="w-16 h-16 rounded-md block"
+                  loading="lazy"
+                  onerror="this.src='https://placehold.co/160x160/faf7ef/3f2a47?text=MAP+QR'"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Eden+Greenz+Kamptee+Road+Nagpur"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="py-2.5 px-3 rounded-full bg-blackberry text-vanilla text-xs font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:bg-plum-deep active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                </svg>
+                Open in Maps
+              </a>
+              <button
+                onclick="copyText('Eden Greenz, Kamptee Road, Nagpur')"
+                class="py-2.5 px-3 rounded-full bg-vanilla-bright border border-blackberry/40 text-blackberry text-xs font-semibold flex items-center justify-center gap-1.5 hover:bg-vanilla active:scale-95 transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Address
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************
+         SECTION 4 — BLESSING, R.S.V.P. (PDF PAGE 7) & COUNTDOWN
+         ******************************************************* -->
+    <section id="blessing" data-nav="blessing" class="pt-6 pb-8 space-y-6">
+
+      <!-- R.S.V.P. / Family Contact Card (PDF Page 7 Exact) -->
+      <div class="reveal light-card rounded-3xl p-6 text-center">
+        <span class="corner corner-tl text-blackberry/50"></span>
+        <span class="corner corner-tr text-blackberry/50"></span>
+        <span class="corner corner-bl text-blackberry/50"></span>
+        <span class="corner corner-br text-blackberry/50"></span>
+
+        <p class="text-[10px] font-bold tracking-[0.26em] uppercase text-plum-muted mb-1.5">
+          ✦ R.S.V.P. ✦
+        </p>
+        <h3 class="font-serif text-2xl font-bold tracking-wider text-blackberry">
+          JANTA MARKETING
+        </h3>
+        <p class="text-xs text-plum-muted mt-1 mb-5">
+          Sevasadan Chowk, Central Avenue, Nagpur
+        </p>
+
+        <div class="space-y-2.5 text-left">
+          <a href="tel:+919370183917" class="flex items-center justify-between p-3.5 rounded-2xl bg-vanilla/70 border border-blackberry/15 hover:bg-vanilla active:scale-[0.99] transition">
+            <div>
+              <p class="text-sm font-semibold text-blackberry">Altaf Sharief</p>
+              <p class="text-xs text-plum-muted tracking-wide">9370183917</p>
+            </div>
+            <span class="w-9 h-9 rounded-full bg-blackberry text-vanilla flex items-center justify-center shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="tel:+919325026611" class="flex items-center justify-between p-3.5 rounded-2xl bg-vanilla/70 border border-blackberry/15 hover:bg-vanilla active:scale-[0.99] transition">
+            <div>
+              <p class="text-sm font-semibold text-blackberry">Aftab Sharief</p>
+              <p class="text-xs text-plum-muted tracking-wide">9325026611</p>
+            </div>
+            <span class="w-9 h-9 rounded-full bg-blackberry text-vanilla flex items-center justify-center shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="tel:+919373101777" class="flex items-center justify-between p-3.5 rounded-2xl bg-vanilla/70 border border-blackberry/15 hover:bg-vanilla active:scale-[0.99] transition">
+            <div>
+              <p class="text-sm font-semibold text-blackberry">Asif Sharief</p>
+              <p class="text-xs text-plum-muted tracking-wide">9373101777</p>
+            </div>
+            <span class="w-9 h-9 rounded-full bg-blackberry text-vanilla flex items-center justify-center shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Closing Blessing Quote Card -->
+      <div class="reveal light-card rounded-3xl p-7 text-center">
+        <p class="font-serif italic text-[19px] text-blackberry leading-relaxed">
+          “Your presence will make our celebration complete; your blessings will make our journey more beautiful.”
+        </p>
+        <p class="font-script text-3xl text-blackberry mt-3">
+          <span class="text-sm text-champagne align-middle mr-2">✦</span>Sharief Family<span class="text-sm text-champagne align-middle ml-2">✦</span>
+        </p>
+      </div>
+
+      <!-- Live Countdown Timer -->
+      <div class="reveal text-center pt-2">
+        <p class="text-[10px] font-bold tracking-[0.24em] uppercase text-plum-muted mb-4">
+          ✦ Counting Down to the Celebrations ✦
+        </p>
+        <div class="grid grid-cols-4 gap-2.5">
+          <div class="bg-vanilla-bright border border-blackberry/30 rounded-2xl py-3.5 px-1 shadow-sm">
+            <span id="cd-days" class="font-serif text-3xl font-bold text-blackberry block leading-none">--</span>
+            <span class="text-[9px] font-bold tracking-[0.15em] uppercase text-plum-muted mt-1.5 block">Days</span>
+          </div>
+          <div class="bg-vanilla-bright border border-blackberry/30 rounded-2xl py-3.5 px-1 shadow-sm">
+            <span id="cd-hours" class="font-serif text-3xl font-bold text-blackberry block leading-none">--</span>
+            <span class="text-[9px] font-bold tracking-[0.15em] uppercase text-plum-muted mt-1.5 block">Hours</span>
+          </div>
+          <div class="bg-vanilla-bright border border-blackberry/30 rounded-2xl py-3.5 px-1 shadow-sm">
+            <span id="cd-mins" class="font-serif text-3xl font-bold text-blackberry block leading-none">--</span>
+            <span class="text-[9px] font-bold tracking-[0.15em] uppercase text-plum-muted mt-1.5 block">Minutes</span>
+          </div>
+          <div class="bg-vanilla-bright border border-blackberry/30 rounded-2xl py-3.5 px-1 shadow-sm">
+            <span id="cd-secs" class="font-serif text-3xl font-bold text-blackberry block leading-none">--</span>
+            <span class="text-[9px] font-bold tracking-[0.15em] uppercase text-plum-muted mt-1.5 block">Seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="reveal flex flex-col items-center gap-3 pt-2">
+        <button
+          onclick="shareInvitation()"
+          class="w-full max-w-[290px] py-3.5 px-6 rounded-full bg-blackberry text-vanilla text-xs font-bold tracking-[0.18em] uppercase shadow-lg hover:bg-plum-deep active:scale-95 transition flex items-center justify-center gap-2.5"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+          </svg>
+          SHARE INVITATION
+        </button>
+
+        <button
+          onclick="openKeepsake()"
+          class="w-full max-w-[290px] py-3 px-6 rounded-full bg-vanilla-bright border border-blackberry/60 text-blackberry text-xs font-bold tracking-[0.18em] uppercase hover:bg-blackberry hover:text-vanilla active:scale-95 transition flex items-center justify-center gap-2"
+        >
+          <span class="text-champagne">✦</span>
+          OPEN KEEPSAKE
+          <span class="text-champagne">✦</span>
+        </button>
+      </div>
+
+      <!-- Footer Bar -->
+      <footer class="reveal light-card rounded-2xl p-5 text-center mt-4">
+        <p class="font-serif text-base font-semibold text-blackberry">
+          24 – 26 December 2026 • Nagpur, Maharashtra
+        </p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       STICKY FLOATING BOTTOM NAVIGATION DOCK
+       ========================================================= -->
+  <nav
+    id="bottom-nav"
+    aria-label="Invitation Sections"
+    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-24px)] max-w-[420px] bg-vanilla-bright/92 backdrop-blur-md border border-blackberry/25 rounded-full p-1.5 shadow-[0_12px_32px_-8px_rgba(43,27,50,0.28)] flex items-center justify-between opacity-0 pointer-events-none transition-opacity duration-700"
+  >
+    <a href="#invitation" data-target="invitation" class="nav-pill active flex-1 py-2 px-2 rounded-full text-[11px] font-semibold text-center transition-all duration-300 bg-blackberry text-vanilla">
+      Invitation
+    </a>
+    <a href="#events" data-target="events" class="nav-pill flex-1 py-2 px-2 rounded-full text-[11px] font-semibold text-center text-plum-muted hover:text-blackberry transition-all duration-300">
+      Events
+    </a>
+    <a href="#venues" data-target="venues" class="nav-pill flex-1 py-2 px-2 rounded-full text-[11px] font-semibold text-center text-plum-muted hover:text-blackberry transition-all duration-300">
+      Venues
+    </a>
+    <a href="#blessing" data-target="blessing" class="nav-pill flex-1 py-2 px-2 rounded-full text-[11px] font-semibold text-center text-plum-muted hover:text-blackberry transition-all duration-300">
+      Blessing
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       QUICK VENUE QR MODAL
+       ========================================================= -->
+  <div id="qr-modal" onclick="if(event.target===this) closeQrModal()" class="fixed inset-0 z-50 bg-plum-deep/65 backdrop-blur-sm hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Venue QR Code">
+    <div class="w-full max-w-[330px] bg-vanilla-bright border border-blackberry/30 rounded-3xl p-6 text-center shadow-2xl">
+      <p class="text-[10px] font-bold tracking-[0.22em] uppercase text-plum-muted mb-1">Scan for Directions</p>
+      <h4 id="qr-modal-title" class="font-serif text-2xl font-semibold text-blackberry leading-tight">Venue</h4>
+      <p id="qr-modal-addr" class="text-xs text-plum-muted mt-1 mb-4">Nagpur</p>
+      <div class="inline-block p-3 bg-[#faf7ef] rounded-2xl border border-blackberry/20 mb-5">
+        <img id="qr-modal-img" src="" alt="Venue Location QR Code" class="w-44 h-44 rounded-lg block" />
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <a id="qr-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-full bg-blackberry text-vanilla text-xs font-semibold">
+          Open Maps
+        </a>
+        <button onclick="closeQrModal()" class="py-2.5 rounded-full bg-vanilla border border-blackberry/30 text-blackberry text-xs font-semibold">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PRINTABLE KEEPSAKE SUMMARY MODAL
+       ========================================================= -->
+  <div id="keepsake-modal" onclick="if(event.target===this) closeKeepsake()" class="fixed inset-0 z-50 bg-plum-deep/65 backdrop-blur-sm hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Wedding Keepsake Summary">
+    <div id="keepsake-printable" class="relative w-full max-w-[420px] max-h-[88vh] overflow-y-auto bg-vanilla-bright border-2 border-blackberry/40 rounded-3xl p-6 shadow-2xl">
+      <span class="corner corner-tl text-blackberry/50"></span>
+      <span class="corner corner-tr text-blackberry/50"></span>
+      <span class="corner corner-bl text-blackberry/50"></span>
+      <span class="corner corner-br text-blackberry/50"></span>
+
+      <div class="text-center border-b border-blackberry/15 pb-4 mb-4">
+        <p class="font-arabic text-xl text-blackberry">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِیْمِ</p>
+        <p class="text-[10px] font-bold tracking-[0.24em] uppercase text-plum-muted mt-1">Commemorative Keepsake</p>
+        <h3 class="font-serif text-2xl font-bold text-blackberry mt-0.5">Sharief Family Wedding</h3>
+        <p class="text-xs text-plum-muted">24 – 26 December 2026 • Nagpur</p>
+      </div>
+
+      <div class="space-y-2.5 text-left text-xs">
+        <div class="p-3 rounded-xl bg-vanilla/65 border border-blackberry/15">
+          <p class="font-bold text-blackberry">01. Nikah Ceremony — Akram &amp; Lubaba</p>
+          <p class="text-plum-muted mt-0.5">Thu, 24th Dec 2026 · 7.30 p.m.</p>
+          <p class="text-blackberry font-medium">The Grand Jashan Lawn, Khairi Kamptee Road, Nagpur</p>
+        </div>
+        <div class="p-3 rounded-xl bg-vanilla/65 border border-blackberry/15">
+          <p class="font-bold text-blackberry">02. Nikah Ceremony — Mohammed Baghdad &amp; Zarina</p>
+          <p class="text-plum-muted mt-0.5">Fri, 25th Dec 2026 · 8.00 p.m. (Followed by Dinner)</p>
+          <p class="text-blackberry font-medium">Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur</p>
+        </div>
+        <div class="p-3 rounded-xl bg-vanilla/65 border border-blackberry/15">
+          <p class="font-bold text-blackberry">03. Walima Ceremony — Mohammed Ikram &amp; Lubaba</p>
+          <p class="text-plum-muted mt-0.5">Fri, 25th Dec 2026 · After Namaz-e-Jumma, 2.00 p.m. Onwards</p>
+          <p class="text-blackberry font-medium">The Ballroom, Eden Greenz, Kamptee Road, Nagpur</p>
+        </div>
+        <div class="p-3 rounded-xl bg-vanilla/65 border border-blackberry/15">
+          <p class="font-bold text-blackberry">04. Carnival — Baghdad &amp; Zarina</p>
+          <p class="text-plum-muted mt-0.5">Sat, 26th Dec 2026 · 11.30 a.m. (Followed by Lunch)</p>
+          <p class="text-blackberry font-medium">Central Lawn, Eden Greenz, Kamptee Road, Nagpur</p>
+        </div>
+        <div class="p-3 rounded-xl bg-vanilla/65 border border-blackberry/15">
+          <p class="font-bold text-blackberry">05. Reception — Mohammed Baghdad &amp; Zarina</p>
+          <p class="text-plum-muted mt-0.5">Sat, 26th Dec 2026 · 8.00 p.m. Onwards</p>
+          <p class="text-blackberry font-medium">Green Velvet Lawn, Eden Greenz, Kamptee Road, Nagpur</p>
+        </div>
+        <div class="p-3 rounded-xl bg-blackberry text-vanilla text-center">
+          <p class="font-bold tracking-wider">R.S.V.P. · JANTA MARKETING</p>
+          <p class="text-vanilla/80 text-[11px] mt-0.5">Sevasadan Chowk, Central Avenue, Nagpur</p>
+          <p class="text-champagne font-medium mt-1">Altaf: 9370183917 · Aftab: 9325026611 · Asif: 9373101777</p>
+        </div>
+      </div>
+
+      <div class="no-print grid grid-cols-2 gap-2.5 mt-5">
+        <button onclick="window.print()" class="py-2.5 rounded-full bg-blackberry text-vanilla text-xs font-semibold">
+          Save / Print
+        </button>
+        <button onclick="closeKeepsake()" class="py-2.5 rounded-full bg-vanilla border border-blackberry/30 text-blackberry text-xs font-semibold">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE JAVASCRIPT & 3-LAYER WEDDING SYNTHESIZER
+       ========================================================= -->
+  <script>
+    /* ---------------------------------------------------------
+       1. RICH 3-LAYER WEDDING INSTRUMENTAL (D MAJOR, ~72 BPM)
+          - Master Gain 0.55 through DynamicsCompressorNode
+          - Layer 1: Warm sustained string/pad chords
+          - Layer 2: Flowing plucked harp eighth-note arpeggios
+          - Layer 3: Expressive bell-piano / celesta lead melody
+          - Gentle stereo echo/reverb feedback tail
+       --------------------------------------------------------- */
+    let audioCtx = null;
+    let masterGain = null;
+    let compressor = null;
+    let delayNodeL = null;
+    let delayNodeR = null;
+    let isMusicPlaying = false;
+    let schedulerTimer = null;
+    let stepIndex = 0;
+
+    // 72 BPM -> 1 beat = 0.8333s, 1 eighth note = 0.4166s
+    const EIGHTH_SEC = 60 / 72 / 2;
+
+    // 8-bar progression (played twice = 16 bars):
+    // Dmaj7 -> Bm7 -> Gmaj7 -> A7sus4 -> Dmaj7 -> F#m7 -> Em7 -> A7
+    const chordProgression = [
+      { pad: [146.83, 220.00, 277.18, 369.99], arp: [293.66, 369.99, 440.00, 554.37, 587.33, 554.37, 440.00, 369.99] }, // Dmaj7
+      { pad: [123.47, 185.00, 220.00, 293.66], arp: [246.94, 293.66, 369.99, 440.00, 493.88, 440.00, 369.99, 293.66] }, // Bm7
+      { pad: [196.00, 246.94, 293.66, 369.99], arp: [196.00, 293.66, 369.99, 440.00, 493.88, 440.00, 369.99, 293.66] }, // Gmaj7
+      { pad: [110.00, 164.81, 220.00, 293.66], arp: [220.00, 293.66, 329.63, 440.00, 554.37, 440.00, 329.63, 293.66] }, // A7sus4
+      { pad: [146.83, 220.00, 277.18, 369.99], arp: [293.66, 369.99, 440.00, 587.33, 659.25, 587.33, 440.00, 369.99] }, // Dmaj7
+      { pad: [185.00, 220.00, 277.18, 329.63], arp: [185.00, 277.18, 329.63, 440.00, 554.37, 440.00, 329.63, 277.18] }, // F#m7
+      { pad: [164.81, 246.94, 293.66, 392.00], arp: [164.81, 246.94, 293.66, 392.00, 493.88, 392.00, 293.66, 246.94] }, // Em7
+      { pad: [110.00, 164.81, 220.00, 277.18], arp: [220.00, 277.18, 329.63, 392.00, 440.00, 392.00, 329.63, 277.18] }, // A7
+    ];
+
+    // 16-bar graceful wedding lead melody (8 eighth-note slots per bar; 0 = rest/hold)
+    const melodyBars = [
+      // Bars 1–8
+      [587.33, 0, 659.25, 0, 739.99, 0, 659.25, 587.33],
+      [493.88, 0, 587.33, 0, 739.99, 0, 0, 0],
+      [493.88, 0, 587.33, 659.25, 739.99, 0, 659.25, 0],
+      [554.37, 0, 440.00, 0, 0, 0, 493.88, 554.37],
+      [587.33, 0, 739.99, 0, 880.00, 0, 739.99, 659.25],
+      [554.37, 0, 659.25, 0, 739.99, 0, 0, 0],
+      [493.88, 0, 587.33, 0, 659.25, 0, 587.33, 493.88],
+      [440.00, 0, 554.37, 0, 659.25, 0, 0, 0],
+      // Bars 9–16 (Gentle soaring variation)
+      [739.99, 0, 880.00, 0, 739.99, 659.25, 587.33, 0],
+      [587.33, 0, 739.99, 0, 659.25, 0, 587.33, 0],
+      [493.88, 0, 587.33, 0, 739.99, 659.25, 587.33, 493.88],
+      [440.00, 0, 554.37, 0, 659.25, 0, 0, 0],
+      [587.33, 0, 659.25, 739.99, 880.00, 0, 739.99, 0],
+      [659.25, 0, 554.37, 0, 440.00, 0, 554.37, 0],
+      [493.88, 0, 587.33, 659.25, 739.99, 0, 659.25, 587.33],
+      [587.33, 0, 0, 0, 440.00, 0, 0, 0],
+    ];
+
+    function initAudioGraph() {
+      if (audioCtx) return;
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      audioCtx = new AudioContextClass();
+
+      // Compressor ensures rich, clearly audible phone speaker output with zero clipping
+      compressor = audioCtx.createDynamicsCompressor();
+      compressor.threshold.setValueAtTime(-16, audioCtx.currentTime);
+      compressor.knee.setValueAtTime(18, audioCtx.currentTime);
+      compressor.ratio.setValueAtTime(4, audioCtx.currentTime);
+      compressor.attack.setValueAtTime(0.01, audioCtx.currentTime);
+      compressor.release.setValueAtTime(0.2, audioCtx.currentTime);
+
+      masterGain = audioCtx.createGain();
+      masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+
+      // Gentle stereo echo / reverb tail
+      delayNodeL = audioCtx.createDelay(1.0);
+      delayNodeR = audioCtx.createDelay(1.0);
+      delayNodeL.delayTime.setValueAtTime(0.32, audioCtx.currentTime);
+      delayNodeR.delayTime.setValueAtTime(0.44, audioCtx.currentTime);
+
+      const fbL = audioCtx.createGain();
+      const fbR = audioCtx.createGain();
+      fbL.gain.setValueAtTime(0.26, audioCtx.currentTime);
+      fbR.gain.setValueAtTime(0.24, audioCtx.currentTime);
+
+      const wetFilter = audioCtx.createBiquadFilter();
+      wetFilter.type = 'lowpass';
+      wetFilter.frequency.setValueAtTime(1800, audioCtx.currentTime);
+
+      const wetGain = audioCtx.createGain();
+      wetGain.gain.setValueAtTime(0.28, audioCtx.currentTime);
+
+      delayNodeL.connect(fbL);
+      fbL.connect(delayNodeR);
+      delayNodeR.connect(fbR);
+      fbR.connect(delayNodeL);
+
+      delayNodeL.connect(wetFilter);
+      delayNodeR.connect(wetFilter);
+      wetFilter.connect(wetGain);
+      wetGain.connect(compressor);
+
+      compressor.connect(masterGain);
+      masterGain.connect(audioCtx.destination);
+    }
+
+    // Layer 1: Warm Sustained String/Pad Chord
+    function triggerPadChord(freqs, now) {
+      const dur = EIGHTH_SEC * 8.2;
+      freqs.forEach((f, idx) => {
+        const osc1 = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const filter = audioCtx.createBiquadFilter();
+        const gain = audioCtx.createGain();
+
+        osc1.type = 'sine';
+        osc2.type = 'triangle';
+        osc1.frequency.setValueAtTime(f, now);
+        osc2.frequency.setValueAtTime(f * 1.003, now); // Subtle warm detune
+
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(780, now);
+
+        const level = idx === 0 ? 0.13 : 0.085;
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(level, now + 0.75);
+        gain.gain.setValueAtTime(level * 0.9, now + dur - 0.9);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+
+        osc1.connect(filter);
+        osc2.connect(filter);
+        filter.connect(gain);
+        gain.connect(compressor);
+
+        osc1.start(now);
+        osc2.start(now);
+        osc1.stop(now + dur + 0.05);
+        osc2.stop(now + dur + 0.05);
+      });
+    }
+
+    // Layer 2: Flowing Plucked Harp Arpeggio
+    function triggerHarpNote(freq, now) {
+      const osc = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const filter = audioCtx.createBiquadFilter();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'triangle';
+      osc2.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+      osc2.frequency.setValueAtTime(freq * 2, now);
+
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(2200, now);
+      filter.frequency.exponentialRampToValueAtTime(650, now + 1.2);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(0.16, now + 0.018);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + 1.65);
+
+      const h2Gain = audioCtx.createGain();
+      h2Gain.gain.setValueAtTime(0.22, now);
+
+      osc.connect(filter);
+      osc2.connect(h2Gain);
+      h2Gain.connect(filter);
+      filter.connect(gain);
+      gain.connect(compressor);
+      gain.connect(delayNodeL);
+
+      osc.start(now);
+      osc2.start(now);
+      osc.stop(now + 1.7);
+      osc2.stop(now + 1.7);
+    }
+
+    // Layer 3: Expressive Bell-Piano / Celesta Lead Melody
+    function triggerMelodyNote(freq, now) {
+      const osc1 = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const osc3 = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc1.type = 'sine';
+      osc2.type = 'triangle';
+      osc3.type = 'sine';
+
+      osc1.frequency.setValueAtTime(freq, now);
+      osc2.frequency.setValueAtTime(freq * 2, now);
+      osc3.frequency.setValueAtTime(freq * 3, now);
+
+      const g2 = audioCtx.createGain();
+      const g3 = audioCtx.createGain();
+      g2.gain.setValueAtTime(0.18, now);
+      g3.gain.setValueAtTime(0.06, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(0.22, now + 0.025);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + 2.4);
+
+      osc1.connect(gain);
+      osc2.connect(g2);
+      g2.connect(gain);
+      osc3.connect(g3);
+      g3.connect(gain);
+
+      gain.connect(compressor);
+      gain.connect(delayNodeR);
+
+      osc1.start(now);
+      osc2.start(now);
+      osc3.start(now);
+      osc1.stop(now + 2.45);
+      osc2.stop(now + 2.45);
+      osc3.stop(now + 2.45);
+    }
+
+    function playStep() {
+      if (!isMusicPlaying || !audioCtx) return;
+      const now = audioCtx.currentTime + 0.03;
+      const bar16 = Math.floor(stepIndex / 8) % 16;
+      const bar8 = bar16 % 8;
+      const beat8 = stepIndex % 8;
+
+      const chord = chordProgression[bar8];
+      if (beat8 === 0) {
+        triggerPadChord(chord.pad, now);
+      }
+
+      triggerHarpNote(chord.arp[beat8], now);
+
+      const leadFreq = melodyBars[bar16][beat8];
+      if (leadFreq > 0) {
+        triggerMelodyNote(leadFreq, now);
+      }
+
+      stepIndex = (stepIndex + 1) % 128;
+    }
+
+    function startMusic() {
+      try {
+        initAudioGraph();
+        // Synchronously resume inside user gesture for iOS Safari & Android Chrome
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        isMusicPlaying = true;
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.linearRampToValueAtTime(0.55, audioCtx.currentTime + 0.8);
+
+        if (!schedulerTimer) {
+          playStep();
+          schedulerTimer = setInterval(playStep, EIGHTH_SEC * 1000);
+        }
+        updateMusicUI();
+      } catch (e) {}
+    }
+
+    function stopMusic() {
+      isMusicPlaying = false;
+      if (audioCtx && masterGain) {
+        masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+        masterGain.gain.linearRampToValueAtTime(0.0001, audioCtx.currentTime + 0.35);
+      }
+      updateMusicUI();
+    }
+
+    function toggleMusic() {
+      if (isMusicPlaying) stopMusic();
+      else startMusic();
+    }
+
+    function updateMusicUI() {
+      const btn = document.getElementById('music-btn');
+      const label = document.getElementById('music-label');
+      if (isMusicPlaying) {
+        btn.classList.remove('paused');
+        btn.classList.add('playing');
+        label.textContent = 'MUTE';
+      } else {
+        btn.classList.remove('playing');
+        btn.classList.add('paused');
+        label.textContent = 'PLAY';
+      }
+    }
+
+    /* ---------------------------------------------------------
+       2. ENVELOPE OPEN SEQUENCE & FULLSCREEN
+       --------------------------------------------------------- */
+    let envelopeOpened = false;
+
+    function openEnvelope() {
+      if (envelopeOpened) return;
+      envelopeOpened = true;
+
+      // Start music synchronously on tap
+      startMusic();
+
+      const envelope = document.getElementById('envelope');
+      const overlay = document.getElementById('envelope-overlay');
+      const topControls = document.getElementById('top-controls');
+      const bottomNav = document.getElementById('bottom-nav');
+
+      envelope.classList.add('is-open');
+
+      setTimeout(() => {
+        overlay.classList.add('hidden-overlay');
+        document.body.classList.remove('locked');
+        topControls.classList.remove('opacity-0', 'pointer-events-none');
+        bottomNav.classList.remove('opacity-0', 'pointer-events-none');
+        initScrollReveal();
+        showToast('Soft music playing — tap Mute anytime');
+      }, 1350);
+    }
+
+    function toggleFullscreen() {
+      try {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen().catch(() => {
+            showToast('Fullscreen not supported in this view');
+          });
+        } else {
+          document.exitFullscreen().catch(() => {});
+        }
+      } catch (e) {
+        showToast('Fullscreen not supported in this view');
+      }
+    }
+
+    /* ---------------------------------------------------------
+       3. STAGGERED SCROLL REVEAL & BOTTOM NAV OBSERVER
+       --------------------------------------------------------- */
+    function initScrollReveal() {
+      const revealEls = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      revealEls.forEach((el) => observer.observe(el));
+    }
+
+    const sections = document.querySelectorAll('section[data-nav]');
+    const navPills = document.querySelectorAll('.nav-pill');
+
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('data-nav');
+          navPills.forEach((pill) => {
+            const active = pill.getAttribute('data-target') === id;
+            if (active) {
+              pill.classList.add('bg-blackberry', 'text-vanilla');
+              pill.classList.remove('text-plum-muted');
+            } else {
+              pill.classList.remove('bg-blackberry', 'text-vanilla');
+              pill.classList.add('text-plum-muted');
+            }
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -50% 0px' });
+
+    sections.forEach((sec) => navObserver.observe(sec));
+
+    /* ---------------------------------------------------------
+       4. LIVE COUNTDOWN (24 DEC 2026, 19:30 IST)
+       --------------------------------------------------------- */
+    const targetTime = new Date('2026-12-24T19:30:00+05:30').getTime();
+
+    function updateCountdown() {
+      const diff = Math.max(0, targetTime - Date.now());
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const m = Math.floor((diff / (1000 * 60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    /* ---------------------------------------------------------
+       5. UTILITIES: TOAST, COPY, .ICS, QR MODAL, SHARE, KEEPSAKE
+       --------------------------------------------------------- */
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 3000);
+    }
+
+    function copyText(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Address copied to clipboard');
+      } catch (e) {
+        showToast('Unable to copy address');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function downloadICS(title, startLocal, endLocal, location, description) {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Sharief Family Wedding//EN',
+        'BEGIN:VEVENT',
+        'DTSTART;TZID=Asia/Kolkata:' + startLocal,
+        'DTEND;TZID=Asia/Kolkata:' + endLocal,
+        'SUMMARY:' + title,
+        'LOCATION:' + location,
+        'DESCRIPTION:' + description,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = title.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '.ics';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Calendar invite downloaded');
+    }
+
+    function openQrModal(title, addr, mapUrl) {
+      document.getElementById('qr-modal-title').textContent = title;
+      document.getElementById('qr-modal-addr').textContent = addr;
+      document.getElementById('qr-modal-link').href = mapUrl;
+      document.getElementById('qr-modal-img').src =
+        'https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=3f2a47&bgcolor=faf7ef&data=' +
+        encodeURIComponent(mapUrl);
+      const modal = document.getElementById('qr-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qr-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function shareInvitation() {
+      const msg =
+        'Bismillahir Rahmanir Raheem\n\n' +
+        'With the blessings of Almighty Allah, we cordially invite you and your family to the Sharief Family Wedding Celebrations (24–26 December 2026, Nagpur).\n\n' +
+        'Open your digital invitation:\n' +
+        window.location.href;
+
+      if (navigator.share) {
+        navigator.share({
+          title: 'Sharief Family Wedding Celebrations',
+          text: msg,
+          url: window.location.href
+        }).catch(() => {});
+      } else {
+        window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+        showToast('Opening WhatsApp to share');
+      }
+    }
+
+    function openKeepsake() {
+      const modal = document.getElementById('keepsake-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeKeepsake() {
+      const modal = document.getElementById('keepsake-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+</body>
+</html>
